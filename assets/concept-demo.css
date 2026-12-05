@@ -1,7 +1,5 @@
 :root {
   color-scheme: light;
-  --serif: Georgia, "Times New Roman", serif;
-  --sans: system-ui, sans-serif;
 }
 .clinic-demo {
   --paper: #f5f8f5;
@@ -29,7 +27,7 @@ a { color: inherit; text-underline-offset: .23em; }
 a:hover { text-decoration-thickness: 2px; }
 img { display: block; width: 100%; height: auto; object-fit: cover; background: var(--surface); }
 h1, h2, h3, p, figure, dl, dd { margin: 0; }
-h1, h2, h3 { font: 400 1.6rem/1.1 var(--serif); text-wrap: balance; }
+h1, h2, h3 { font: 550 1.6rem/1.1 var(--sans); text-wrap: balance; }
 h1 { font-size: clamp(2.9rem, 7.5vw, 6.5rem); letter-spacing: -.05em; margin: .65rem 0 1rem; }
 h2 { font-size: clamp(2.15rem, 5vw, 4rem); letter-spacing: -.04em; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
@@ -41,7 +39,7 @@ h2 { font-size: clamp(2.15rem, 5vw, 4rem); letter-spacing: -.04em; }
 .demo-bar a:focus-visible, footer a:focus-visible { outline-color: var(--white); }
 .site-nav { border-bottom: 1px solid var(--line); }
 nav { min-height: 4.5rem; padding-block: .35rem; }
-.wordmark { font: 400 1.6rem/1.15 var(--serif); text-decoration: none; }
+.wordmark { font: 400 1.6rem/1.15 var(--sans); text-decoration: none; }
 .property-demo .wordmark { font: 750 1.15rem var(--sans); letter-spacing: .1em; }
 .nav-links { font-size: .9375rem; }
 .eyebrow { color: var(--accent); font-size: .8125rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }

@@ -6,6 +6,7 @@
 <meta name="theme-color" content="#20291d">
 <meta name="description" content="Explore Oliva, an interactive restaurant website concept by Monark Enterprise. Browse the sample menu and try the reservation flow.">
 <title>Oliva | Restaurant website demo by Monark Enterprise</title>
+<link rel="stylesheet" href="../assets/typography.css">
 <style>
   :root {
     --paper: #f8f1e6;
@@ -13,21 +14,20 @@
     --muted: #53564a;
     --line: #d7c9b4;
     --gold: #f5d59f;
-    --serif: Georgia, "Times New Roman", serif;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--sans); }
   a { color: inherit; text-underline-offset: .22em; }
   :focus-visible { outline: 3px solid #976529; outline-offset: 4px; }
   .hero :focus-visible, footer :focus-visible { outline-color: var(--gold); }
   h1, h2, h3, p { margin: 0; }
-  h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.07; text-wrap: balance; }
+  h1, h2, h3 { font-family: var(--sans); font-weight: 550; line-height: 1.07; text-wrap: balance; }
   h2 { font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: -.045em; }
   .wrap { width: min(72rem, calc(100% - 2.5rem)); margin-inline: auto; }
   .studio { padding: .5rem 0; color: var(--ink); background: var(--gold); font-size: .875rem; }
   .studio .wrap, nav, .nav-links { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; }
   nav { min-height: 4.5rem; padding-block: .75rem; }
-  .wordmark { font: 400 2rem/1 var(--serif); letter-spacing: .13em; text-decoration: none; }
+  .wordmark { font: 400 2rem/1 var(--sans); letter-spacing: .13em; text-decoration: none; }
   .nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
   .hero { position: relative; isolation: isolate; background: var(--ink); color: var(--paper); }
   .hero img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; object-fit: cover; object-position: center 52%; }
@@ -38,7 +38,7 @@
   h1 { margin-block: .75rem 1.25rem; font-size: clamp(3.15rem, 8vw, 7rem); letter-spacing: -.055em; }
   .hero-copy > p:last-of-type { max-width: 33ch; font-size: 1.1rem; }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.35rem; margin-top: 1.5rem; }
-  .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .7rem 1rem; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); font: 650 1rem/1.4 system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .7rem 1rem; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); font: 650 1rem/1.4 var(--sans); text-decoration: none; cursor: pointer; }
   .button:hover { background: #394332; }
   .hero .button { background: var(--gold); border-color: var(--gold); color: var(--ink); }
   .hero .button:hover { background: #fce6bc; }
@@ -49,7 +49,7 @@
   .menu-photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
   details { border-top: 1px solid var(--line); }
   details:last-child { border-bottom: 1px solid var(--line); }
-  summary { cursor: pointer; padding-block: .85rem; min-height: 44px; font: 400 1.65rem/1.3 var(--serif); }
+  summary { cursor: pointer; padding-block: .85rem; min-height: 44px; font: 400 1.65rem/1.3 var(--sans); }
   dl { margin: 0 0 1.25rem; }
   dt { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; font-weight: 680; }
   .menu-price { flex: none; font-variant-numeric: tabular-nums; }
@@ -62,7 +62,7 @@
   form > p { margin-bottom: 1rem; }
   .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-bottom: 1rem; }
   label { display: grid; gap: .3rem; font-weight: 650; min-width: 0; }
-  input, select { width: 100%; min-width: 0; min-height: 44px; padding: .4rem; border: 1px solid #726a5e; color: var(--ink); background: #fffaf2; font: 1rem system-ui, sans-serif; border-radius: 0; }
+  input, select { width: 100%; min-width: 0; min-height: 44px; padding: .4rem; border: 1px solid #726a5e; color: var(--ink); background: #fffaf2; font: 1rem var(--sans); border-radius: 0; }
   .result { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
   .result p { margin-bottom: .75rem; overflow-wrap: anywhere; }
   footer { background: var(--ink); color: var(--paper); padding: 1.75rem 0; }
@@ -87,8 +87,8 @@
     </nav>
     <div class="hero-copy">
       <p class="eyebrow">Italian dining · Beirut</p>
-      <h1>Good food. Long evenings.</h1>
-      <p>Handmade pasta, seasonal plates and a table worth taking your time at.</p>
+      <h1>Pull up a chair.</h1>
+      <p>Start with something to share, stay for a bowl of handmade pasta, and leave a little room for tiramisù.</p>
       <div class="actions"><a class="button" href="#menu">Explore the menu</a><a href="#reserve">Try a reservation</a></div>
     </div>
   </div>
@@ -96,12 +96,12 @@
 <main>
   <section id="menu" aria-labelledby="menu-title">
     <div class="wrap">
-      <div class="section-intro"><h2 id="menu-title">From the kitchen</h2><p>Sample menu · Italian classics and seasonal ingredients. Prices in USD.</p></div>
+      <div class="section-intro"><h2 id="menu-title">From the kitchen</h2><p>Take a look through our sample menu. All prices are in US dollars.</p></div>
       <div class="menu-layout">
         <img class="menu-photo" src="../assets/oliva-960.webp" alt="A plated dish served at a restaurant table" loading="lazy" decoding="async">
         <div>
           <details open>
-            <summary>Antipasti</summary>
+            <summary>Starters</summary>
             <dl>
               <dt><span>Burrata</span><span class="menu-price">$13</span></dt>
               <dd>Heirloom tomatoes, basil and extra virgin olive oil.</dd>
@@ -127,7 +127,7 @@
             </dl>
           </details>
           <details>
-            <summary>Secondi</summary>
+            <summary>Mains</summary>
             <dl>
               <dt><span>Branzino al limone</span><span class="menu-price">$25</span></dt>
               <dd>Sea bass with lemon and seasonal greens.</dd>
@@ -140,7 +140,7 @@
             </dl>
           </details>
           <details>
-            <summary>Dolci</summary>
+            <summary>Something sweet</summary>
             <dl>
               <dt><span>Tiramisù</span><span class="menu-price">$8</span></dt>
               <dd>Espresso, mascarpone and cocoa.</dd>
@@ -174,11 +174,11 @@
   <section class="booking" id="reserve" aria-labelledby="reserve-title">
     <div class="wrap booking-layout">
       <div>
-        <h2 id="reserve-title">A table at Oliva</h2>
+        <h2 id="reserve-title">When would you like a table?</h2>
         <div class="hours" id="hours"><h3>Sample opening hours</h3><p>Tuesday–Thursday · 6–10 pm<br>Friday–Sunday · 6–11 pm<br>Monday · Closed</p></div>
       </div>
       <form id="reservation" aria-label="Try a sample reservation">
-        <p>Try the reservation flow. This is a fictional restaurant. The WhatsApp test opens a draft to Monark Enterprise for you to review.</p>
+        <p>Pick a date and tell us how many people are coming. Oliva is a fictional restaurant. You can try the request in a WhatsApp draft to Monark Enterprise.</p>
         <noscript>Enable JavaScript to try the reservation flow.</noscript>
         <fieldset id="booking-fields" hidden style="border:0;padding:0;margin:0;min-width:0">
           <div class="fields">
@@ -190,7 +190,7 @@
         </fieldset>
         <div class="result" id="result" hidden>
           <p id="message" role="status"></p>
-          <a id="whatsapp" class="button" target="_blank" rel="noopener noreferrer">Open WhatsApp test draft</a>
+          <a id="whatsapp" class="button" target="_blank" rel="noopener noreferrer">Try it in WhatsApp</a>
         </div>
       </form>
     </div>
@@ -198,7 +198,7 @@
   <section id="get-a-site" aria-labelledby="studio-enquiry-title">
     <div class="wrap">
       <h2 id="studio-enquiry-title">Get a site like Oliva</h2>
-      <div class="actions"><a class="button" href="https://wa.me/9613409717?text=Hi%20Jimmy%2C%20I%20tried%20the%20Oliva%20demo.%20I%27d%20like%20a%20website%20for%20my%20restaurant%20with%20a%20menu%20and%20WhatsApp%20reservations.%20Could%20we%20discuss%20it%3F" target="_blank" rel="noopener noreferrer">Ask Monark Enterprise on WhatsApp</a></div>
+      <div class="actions"><a class="button" href="https://wa.me/9613409717?text=Hi%20Jimmy%2C%20I%20tried%20the%20Oliva%20demo.%20I%27d%20like%20a%20website%20for%20my%20restaurant%20with%20a%20menu%20and%20WhatsApp%20reservations.%20Could%20we%20discuss%20it%3F" target="_blank" rel="noopener noreferrer">Chat with Jimmy on WhatsApp</a></div>
     </div>
   </section>
 </main>
