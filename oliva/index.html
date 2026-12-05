@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20291d">
+<meta name="description" content="Explore Oliva, an interactive restaurant website concept by Monark Enterprise. Browse the sample menu and try the reservation flow.">
+<title>Oliva | Restaurant website demo by Monark Enterprise</title>
+<style>
+  :root {
+    --paper: #f8f1e6;
+    --ink: #20291d;
+    --muted: #53564a;
+    --line: #d7c9b4;
+    --gold: #f5d59f;
+    --serif: Georgia, "Times New Roman", serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+  a { color: inherit; text-underline-offset: .22em; }
+  :focus-visible { outline: 3px solid #976529; outline-offset: 4px; }
+  .hero :focus-visible, footer :focus-visible { outline-color: var(--gold); }
+  h1, h2, h3, p { margin: 0; }
+  h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.07; text-wrap: balance; }
+  h2 { font-size: clamp(2.5rem, 6vw, 4.8rem); letter-spacing: -.045em; }
+  .wrap { width: min(72rem, calc(100% - 2.5rem)); margin-inline: auto; }
+  .studio { padding: .5rem 0; color: var(--ink); background: var(--gold); font-size: .875rem; }
+  .studio .wrap, nav, .nav-links { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem 1rem; }
+  nav { min-height: 4.5rem; padding-block: .75rem; }
+  .wordmark { font: 400 2rem/1 var(--serif); letter-spacing: .13em; text-decoration: none; }
+  .nav-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .hero { position: relative; isolation: isolate; background: var(--ink); color: var(--paper); }
+  .hero img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; object-fit: cover; object-position: center 52%; }
+  .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #182016ea, #182016a6 57%, #18201652), linear-gradient(180deg, #182016b5, transparent 35%); }
+  .hero-copy { padding-block: clamp(4.25rem, 11vw, 9rem); max-width: 42rem; }
+  .eyebrow { font-size: .8125rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+  .hero .eyebrow { color: var(--gold); }
+  h1 { margin-block: .75rem 1.25rem; font-size: clamp(3.15rem, 8vw, 7rem); letter-spacing: -.055em; }
+  .hero-copy > p:last-of-type { max-width: 33ch; font-size: 1.1rem; }
+  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.35rem; margin-top: 1.5rem; }
+  .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: .7rem 1rem; border: 1px solid var(--ink); background: var(--ink); color: var(--paper); font: 650 1rem/1.4 system-ui, sans-serif; text-decoration: none; cursor: pointer; }
+  .button:hover { background: #394332; }
+  .hero .button { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+  .hero .button:hover { background: #fce6bc; }
+  section { padding-block: clamp(3rem, 8vw, 6rem); }
+  .section-intro { margin-bottom: 2rem; }
+  .section-intro p { color: var(--muted); margin-top: .65rem; }
+  .menu-layout, .booking-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); gap: clamp(1.75rem, 6vw, 5rem); align-items: start; }
+  .menu-photo { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; display: block; }
+  details { border-top: 1px solid var(--line); }
+  details:last-child { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; padding-block: .85rem; min-height: 44px; font: 400 1.65rem/1.3 var(--serif); }
+  dl { margin: 0 0 1.25rem; }
+  dt { font-weight: 680; }
+  dd { margin: .15rem 0 .75rem; color: var(--muted); }
+  .booking { background: #eae0ce; }
+  .hours { margin-top: 1.5rem; }
+  .hours h3 { font-size: 1.5rem; margin-bottom: .5rem; }
+  .hours p { color: var(--muted); }
+  form { padding: clamp(1rem, 4vw, 2rem); border: 1px solid var(--line); background: var(--paper); }
+  form > p { margin-bottom: 1rem; }
+  .fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; margin-bottom: 1rem; }
+  label { display: grid; gap: .3rem; font-weight: 650; min-width: 0; }
+  input, select { width: 100%; min-width: 0; min-height: 44px; padding: .4rem; border: 1px solid #726a5e; color: var(--ink); background: #fffaf2; font: 1rem system-ui, sans-serif; border-radius: 0; }
+  .result { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+  .result p { margin-bottom: .75rem; overflow-wrap: anywhere; }
+  footer { background: var(--ink); color: var(--paper); padding: 1.75rem 0; }
+  @media (max-width: 43rem) {
+    .menu-layout, .booking-layout { grid-template-columns: minmax(0, 1fr); }
+    .menu-photo { aspect-ratio: 16 / 9; }
+  }
+  @media (max-width: 24rem) {
+    .fields { grid-template-columns: minmax(0, 1fr); }
+    .wordmark { font-size: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="studio"><div class="wrap"><span>Restaurant website demo</span><a href="../#work">Back to Monark Enterprise</a></div></div>
+<header class="hero">
+  <img src="../assets/restaurant-interior.webp" alt="" fetchpriority="high">
+  <div class="wrap">
+    <nav aria-label="Oliva navigation">
+      <a class="wordmark" href="./">OLIVA</a>
+      <div class="nav-links"><a href="#menu">Menu</a><a href="#hours">Hours</a><a href="#reserve">Reserve</a></div>
+    </nav>
+    <div class="hero-copy">
+      <p class="eyebrow">Italian dining · Beirut</p>
+      <h1>Good food. Long evenings.</h1>
+      <p>Handmade pasta, seasonal plates and a table worth taking your time at.</p>
+      <div class="actions"><a class="button" href="#menu">Explore the menu</a><a href="#reserve">Try a reservation</a></div>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-intro"><h2 id="menu-title">From the kitchen</h2><p>Sample menu · Italian classics and seasonal ingredients.</p></div>
+      <div class="menu-layout">
+        <img class="menu-photo" src="../assets/oliva-960.webp" alt="A plated dish served at a restaurant table" loading="lazy" decoding="async">
+        <div>
+          <details open><summary>Antipasti</summary>
+            <dl><dt>Burrata</dt><dd>Heirloom tomatoes, basil and extra virgin olive oil.</dd><dt>Arancini ai funghi</dt><dd>Crisp mushroom risotto bites with Parmigiano.</dd></dl>
+          </details>
+          <details><summary>Pasta &amp; mains</summary>
+            <dl><dt>Tagliatelle al ragù</dt><dd>Hand-cut pasta with slow-cooked beef ragù.</dd><dt>Risotto ai funghi</dt><dd>Wild mushrooms, thyme and Parmigiano.</dd><dt>Branzino al limone</dt><dd>Sea bass with lemon and seasonal greens.</dd></dl>
+          </details>
+          <details><summary>Dolci</summary>
+            <dl><dt>Tiramisù</dt><dd>Espresso, mascarpone and cocoa.</dd><dt>Panna cotta</dt><dd>Vanilla cream with seasonal fruit.</dd></dl>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="booking" id="reserve" aria-labelledby="reserve-title">
+    <div class="wrap booking-layout">
+      <div>
+        <h2 id="reserve-title">A table at Oliva</h2>
+        <div class="hours" id="hours"><h3>Sample opening hours</h3><p>Tuesday–Thursday · 6–10 pm<br>Friday–Sunday · 6–11 pm<br>Monday · Closed</p></div>
+      </div>
+      <form id="reservation" aria-label="Try a sample reservation">
+        <p>Try the reservation flow. This is a fictional restaurant. The WhatsApp test opens a draft to Monark Enterprise for you to review.</p>
+        <noscript>Enable JavaScript to try the reservation flow.</noscript>
+        <fieldset id="booking-fields" hidden style="border:0;padding:0;margin:0;min-width:0">
+          <div class="fields">
+            <label>Date<input id="date" name="date" type="date" required></label>
+            <label><span id="time-label">Time</span><select name="time" aria-labelledby="time-label"><option>6:00 pm</option><option>6:30 pm</option><option>7:00 pm</option><option>7:30 pm</option><option>8:00 pm</option><option>8:30 pm</option><option>9:00 pm</option></select></label>
+            <label><span id="guests-label">Guests</span><select name="guests" aria-labelledby="guests-label"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label>
+          </div>
+          <button class="button" type="submit">Preview request</button>
+        </fieldset>
+        <div class="result" id="result" hidden>
+          <p id="message" role="status"></p>
+          <a id="whatsapp" class="button" target="_blank" rel="noopener noreferrer">Open WhatsApp test draft</a>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Oliva is a restaurant concept by <a href="../#work">Monark Enterprise</a>.</div></footer>
+<script>
+  const form = document.getElementById('reservation');
+  const date = document.getElementById('date');
+  const result = document.getElementById('result');
+  const today = new Date();
+  const dateFormat = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Beirut', year: 'numeric', month: '2-digit', day: '2-digit' });
+  date.min = dateFormat.format(today);
+  document.getElementById('booking-fields').hidden = false;
+
+  form.addEventListener('input', () => {
+    date.setCustomValidity('');
+    result.hidden = true;
+  });
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    const selectedDate = new Date(date.value + 'T12:00:00Z');
+    if (selectedDate.getUTCDay() === 1) {
+      date.setCustomValidity('Oliva is closed on Mondays. Choose another date.');
+      date.reportValidity();
+      return;
+    }
+    const data = new FormData(form);
+    const guests = Number(data.get('guests'));
+    const formattedDate = new Intl.DateTimeFormat('en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(selectedDate);
+    const message = `Oliva demo request for ${guests} ${guests === 1 ? 'guest' : 'guests'} on ${formattedDate} at ${data.get('time')} (Beirut time).`;
+    document.getElementById('message').textContent = message;
+    document.getElementById('whatsapp').href = 'https://wa.me/9613409717?text=' + encodeURIComponent(message);
+    result.hidden = false;
+    document.getElementById('whatsapp').focus();
+  });
+</script>
+</body>
+</html>

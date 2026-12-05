@@ -191,6 +191,7 @@ body:has(:is(input, select, textarea):focus) .whatsapp-float { visibility: hidde
 .gallery-open { display: none; margin-top: 1rem; background: transparent; border: 0; border-bottom: 1px solid currentColor; padding: .5rem 0; color: var(--gold); font: 600 1rem var(--sans); cursor: pointer; }
 .js .gallery-open { display: inline-block; }
 .gallery-open::after { content: ""; position: absolute; inset: 0; }
+.demo-link { position: relative; display: inline-flex; align-items: center; min-height: 44px; margin: .5rem 0 0 1rem; color: var(--gold); text-decoration: underline; text-underline-offset: .2em; font-weight: 600; }
 .concept:focus-within { outline: 2px solid var(--gold); outline-offset: 4px; }
 .gallery { width: min(60rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); padding: clamp(1rem, 3vw, 2rem); color: #f2eee7; background: #191918; border: 1px solid #777167; }
 .gallery::backdrop { background: #000c; }
@@ -258,6 +259,7 @@ body:has(.gallery[open]) { overflow: hidden; }
           <h3 id="hospitality-title">Hospitality &amp; Restaurants</h3>
           <p>A warm introduction to the dining room, with menus, opening hours and reservations easy to find.</p>
         <button class="gallery-open" type="button" data-gallery="hospitality" aria-haspopup="dialog">View concept<span class="sr-only"> — Hospitality &amp; Restaurants</span></button>
+        <a class="demo-link" href="oliva/">Try the Oliva demo</a>
     </div>
       </article>
 
