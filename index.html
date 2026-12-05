@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#191918">
-<meta name="description" content="MONARK ENTERPRISE builds mobile-first business websites, landing pages and redesigns. Explore concepts for restaurants, clinics and property businesses.">
+<meta name="description" content="MONARK ENTERPRISE is a founder-led digital studio building websites for businesses internationally, with a focus on visibility, direct enquiries and bookings.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MONARK ENTERPRISE">
 <meta property="og:title" content="MONARK ENTERPRISE | Web Design for Businesses">
-<meta property="og:description" content="Independent web design studio for business websites, landing pages and redesigns.">
+<meta property="og:description" content="Founder-led digital studio building websites that help businesses get found, earn trust and turn visits into enquiries.">
 <title>MONARK ENTERPRISE | Web Design for Businesses</title>
 <script>document.documentElement.classList.add('js');</script>
 <style>
@@ -188,10 +188,19 @@ body:has(:is(input, select, textarea):focus) .whatsapp-float { visibility: hidde
 .hero-feature img { filter: brightness(1.12); }
 .concept-preview img { filter: brightness(1.08); }
 .concept { position: relative; }
-.gallery-open { display: none; margin-top: 1rem; background: transparent; border: 0; border-bottom: 1px solid currentColor; padding: .5rem 0; color: var(--gold); font: 600 1rem var(--sans); cursor: pointer; }
+.concept-info { display: flex; flex: 1; flex-direction: column; }
+.concept-actions { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: clamp(.75rem, 2vw, 1rem); margin-top: auto; padding-top: .5rem; }
+.concept-actions :is(.gallery-open, .demo-link) {
+  min-height: 44px; padding: 0; border: 0; background: transparent;
+  color: var(--gold); font: 600 1rem/44px var(--sans); white-space: nowrap;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .28em; text-decoration-skip-ink: none;
+}
+.gallery-open { display: none; cursor: pointer; }
 .js .gallery-open { display: inline-block; }
 .gallery-open::after { content: ""; position: absolute; inset: 0; }
-.demo-link { position: relative; display: inline-flex; align-items: center; min-height: 44px; margin: .5rem 0 0 1rem; color: var(--gold); text-decoration: underline; text-underline-offset: .2em; font-weight: 600; }
+.demo-link { position: relative; display: inline-block; }
+.studio-title { font-size: clamp(1.3rem, 2.3vw, 1.65rem); line-height: 1.2; margin-bottom: .6rem; }
+.studio-copy { margin-bottom: 1.1rem; }
 .concept:focus-within { outline: 2px solid var(--gold); outline-offset: 4px; }
 .gallery { width: min(60rem, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); padding: clamp(1rem, 3vw, 2rem); color: #f2eee7; background: #191918; border: 1px solid #777167; }
 .gallery::backdrop { background: #000c; }
@@ -224,9 +233,9 @@ body:has(.gallery[open]) { overflow: hidden; }
 <main id="main" tabindex="-1">
 <div class="wrap hero">
 <div>
-<div class="eyebrow">Independent digital studio · Lead by design.</div>
+<div class="eyebrow">Independent, founder-led digital studio</div>
 <h1>Your business deserves a <em>website that works.</em></h1>
-<p class="hero-copy">Thoughtful websites that help people understand your business and get in touch.</p>
+<p class="hero-copy">We build websites that help customers find you online, understand what you offer and take the next step: send an enquiry, make a reservation or request an appointment.</p>
 <div class="actions"><a class="btn" href="#contact">Start a project</a><a class="hero-link" href="#work">View concepts</a></div>
 </div>
 <figure class="hero-feature">
@@ -241,7 +250,7 @@ body:has(.gallery[open]) { overflow: hidden; }
     <div class="section-head">
       <div class="eyebrow">Selected concepts</div>
       <h2 id="work-title">Every business has a story. <em>Let’s give it a home.</em></h2>
-      <p>Three illustrative website concepts for different industries.</p>
+      <p>Three fictional businesses, three interactive demos. Explore how a customer would browse a menu, request an appointment or enquire about a property.</p>
     </div>
     <div class="concepts">
       <article class="concept" aria-labelledby="hospitality-title">
@@ -258,9 +267,11 @@ body:has(.gallery[open]) { overflow: hidden; }
         <div class="concept-info">
           <h3 id="hospitality-title">Hospitality &amp; Restaurants</h3>
           <p>A warm introduction to the dining room, with menus, opening hours and reservations easy to find.</p>
-        <button class="gallery-open" type="button" data-gallery="hospitality" aria-haspopup="dialog">View concept<span class="sr-only"> — Hospitality &amp; Restaurants</span></button>
-        <a class="demo-link" href="oliva/">Try the Oliva demo</a>
-    </div>
+          <div class="concept-actions">
+            <button class="gallery-open" type="button" data-gallery="hospitality" aria-haspopup="dialog">View concept<span class="sr-only"> — Hospitality &amp; Restaurants</span></button>
+            <a class="demo-link" href="oliva/">Try the demo<span class="sr-only"> — Oliva</span></a>
+          </div>
+        </div>
       </article>
 
       <article class="concept" aria-labelledby="clinic-title">
@@ -277,9 +288,11 @@ body:has(.gallery[open]) { overflow: hidden; }
         <div class="concept-info">
           <h3 id="clinic-title">Clinics &amp; Professional Services</h3>
           <p>A calm, clear layout for introducing practitioners, explaining treatments and guiding visitors to an appointment enquiry.</p>
-        <button class="gallery-open" type="button" data-gallery="clinic" aria-haspopup="dialog">View concept<span class="sr-only"> — Clinics &amp; Professional Services</span></button>
-        <a class="demo-link" href="atelier-health/">Try the Atelier Health demo</a>
-    </div>
+          <div class="concept-actions">
+            <button class="gallery-open" type="button" data-gallery="clinic" aria-haspopup="dialog">View concept<span class="sr-only"> — Clinics &amp; Professional Services</span></button>
+            <a class="demo-link" href="atelier-health/">Try the demo<span class="sr-only"> — Atelier Health</span></a>
+          </div>
+        </div>
       </article>
 
       <article class="concept" aria-labelledby="property-title">
@@ -296,20 +309,22 @@ body:has(.gallery[open]) { overflow: hidden; }
         <div class="concept-info">
           <h3 id="property-title">Construction &amp; Property</h3>
           <p>Project photography leads the way, with room for build details, development information and project enquiries.</p>
-        <button class="gallery-open" type="button" data-gallery="property" aria-haspopup="dialog">View concept<span class="sr-only"> — Construction &amp; Property</span></button>
-        <a class="demo-link" href="form-found/">Try the Form / Found demo</a>
-    </div>
+          <div class="concept-actions">
+            <button class="gallery-open" type="button" data-gallery="property" aria-haspopup="dialog">View concept<span class="sr-only"> — Construction &amp; Property</span></button>
+            <a class="demo-link" href="form-found/">Try the demo<span class="sr-only"> — Form / Found</span></a>
+          </div>
+        </div>
       </article>
     </div>
   </div>
 </section>
 <section id="services">
 <div class="wrap">
-<div class="section-head"><div class="eyebrow">What we can build</div><h2>The right website for the next stage of your business.</h2><p>Focused on what your customers need to see and what your business needs to achieve.</p></div>
+<div class="section-head"><div class="eyebrow">What we can build</div><h2>The right website for the next stage of your business.</h2><p>We start with a business goal, not a look. That might mean making your services easier to find on Google, bringing in more direct bookings or turning visits into qualified enquiries.</p></div>
 <div class="services">
-<div class="service"><div class="number eyebrow">01 / PRESENCE</div><h3>Business websites</h3><p>A polished multi-section website explaining who you are, what you offer and how to reach you.</p></div>
-<div class="service"><div class="number eyebrow">02 / CAMPAIGNS</div><h3>Landing pages</h3><p>A focused page for a service, promotion, launch or specific customer action.</p></div>
-<div class="service"><div class="number eyebrow">03 / REFRESH</div><h3>Website redesign</h3><p>A more modern, clear and mobile-friendly experience for an existing business.</p></div>
+<div class="service"><div class="number eyebrow">01 / PRESENCE</div><h3>Business websites</h3><p>Give customers one place to discover what you offer, see why they should choose you and contact you directly.</p></div>
+<div class="service"><div class="number eyebrow">02 / CAMPAIGNS</div><h3>Landing pages</h3><p>Give a launch or campaign one clear next step, such as requesting a quote or booking a consultation.</p></div>
+<div class="service"><div class="number eyebrow">03 / REFRESH</div><h3>Website redesign</h3><p>Make your existing site easier to use on phones and remove friction from enquiries, reservations or appointment requests.</p></div>
 <div class="service"><div class="number eyebrow">04 / PERSONAL</div><h3>Portfolio websites</h3><p>A professional space to present your work, experience and capabilities.</p></div>
 <div class="service"><div class="number eyebrow">05 / CONNECTION</div><h3>Contact & maps</h3><p>WhatsApp, enquiry links, location maps and useful contact details in the right places.</p></div>
 <div class="service"><div class="number eyebrow">06 / REACH</div><h3>Multilingual options</h3><p>Structure and content options for businesses serving customers in more than one language.</p></div>
@@ -321,31 +336,35 @@ body:has(.gallery[open]) { overflow: hidden; }
 <div class="section-head"><div class="eyebrow">A straightforward process</div><h2>Good work. No guesswork.</h2><p>You know what is happening, what it costs and what comes next.</p></div>
 <div class="steps">
 <div class="step"><div class="step-no">01</div><h3>We listen</h3><p>Tell us about your business, your customers and what you need the website to do.</p></div>
-<div class="step"><div class="step-no">02</div><h3>We plan</h3><p>You receive a clear scope, proposed timeline and price before work begins.</p></div>
+<div class="step"><div class="step-no">02</div><h3>We plan</h3><p>You receive an itemised quote and written agreement covering the scope, timeline, revisions and support before work begins.</p></div>
 <div class="step"><div class="step-no">03</div><h3>We create</h3><p>We design and build, then share the work for your feedback and agreed revisions.</p></div>
-<div class="step"><div class="step-no">04</div><h3>We launch</h3><p>Once approved and paid, your website is prepared for launch and handover.</p></div>
+<div class="step"><div class="step-no">04</div><h3>We launch</h3><p>After final approval and payment, we launch the site, transfer access securely and walk you through what you’ll manage.</p></div>
 </div>
 </div>
 </section>
 <section>
 <div class="wrap split">
-<div><div class="eyebrow">The Monark Enterprise approach</div><h2>Small studio attention. A professional finish.</h2><p>No unnecessary complexity. Just a considered website shaped around your goals, your customers and your brand.</p></div>
+<div><div class="eyebrow">Meet the founder</div><h2>Jimmy El Khoury</h2><p>I founded MONARK ENTERPRISE after working in construction, healthcare settings and business operations. That experience shapes how I design: a quote request should give your team enough detail to respond, and a booking or appointment enquiry should be easy for customers to make.</p></div>
+<div>
+<h3 class="studio-title">A small studio you work with directly</h3>
+<p class="studio-copy">MONARK ENTERPRISE is an independent digital studio serving businesses internationally. You work directly with Jimmy, who is accountable for your project from the first conversation through handover.</p>
 <div class="principles">
 <div class="principle"><span>Designed for real people</span><span>✓</span></div>
 <div class="principle"><span>Works beautifully on phones</span><span>✓</span></div>
 <div class="principle"><span>Clear scope before we start</span><span>✓</span></div>
 <div class="principle"><span>Direct contact throughout</span><span>✓</span></div>
-<div class="principle"><span>No invented promises or results</span><span>✓</span></div>
+<div class="principle"><span>Built around your business goals</span><span>✓</span></div>
+</div>
 </div>
 </div>
 </section>
 <section class="terms">
 <div class="wrap">
-<div class="section-head"><div class="eyebrow">Straightforward from day one</div><h2>Clear terms. No surprises.</h2><p>Every project receives a written scope and quote before work begins.</p></div>
+<div class="section-head"><div class="eyebrow">Straightforward from day one</div><h2>Clear terms. No surprises.</h2><p>Before work begins, you get a written agreement and a clear quote that separates the project price from any recurring costs.</p></div>
 <div class="terms-grid">
 <div class="term"><h3>50% to begin</h3><p>A 50% deposit reserves your project and starts the work. The remaining balance is due before final launch and handover.</p></div>
-<div class="term"><h3>Your domain, yours</h3><p>You own your domain and pay its registration and renewal directly. We can guide you through the setup.</p></div>
-<div class="term"><h3>Agreed scope</h3><p>Deliverables, timeline and included revisions are agreed in advance. Any additional work is discussed before it is added.</p></div>
+<div class="term"><h3>Your domain, yours</h3><p>Your domain is registered in your name, with renewal costs paid directly to your registrar. At handover, we transfer site files and agreed account access securely.</p></div>
+<div class="term"><h3>Revisions &amp; support</h3><p>We agree on the included revisions, what post-launch support covers and how long it lasts. Extra work is quoted before you approve it.</p></div>
 </div>
 </div>
 </section>
