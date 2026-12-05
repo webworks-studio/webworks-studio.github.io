@@ -51,7 +51,8 @@
   details:last-child { border-bottom: 1px solid var(--line); }
   summary { cursor: pointer; padding-block: .85rem; min-height: 44px; font: 400 1.65rem/1.3 var(--serif); }
   dl { margin: 0 0 1.25rem; }
-  dt { font-weight: 680; }
+  dt { display: flex; justify-content: space-between; align-items: baseline; gap: .75rem; font-weight: 680; }
+  .menu-price { flex: none; font-variant-numeric: tabular-nums; }
   dd { margin: .15rem 0 .75rem; color: var(--muted); }
   .booking { background: #eae0ce; }
   .hours { margin-top: 1.5rem; }
@@ -95,18 +96,76 @@
 <main>
   <section id="menu" aria-labelledby="menu-title">
     <div class="wrap">
-      <div class="section-intro"><h2 id="menu-title">From the kitchen</h2><p>Sample menu · Italian classics and seasonal ingredients.</p></div>
+      <div class="section-intro"><h2 id="menu-title">From the kitchen</h2><p>Sample menu · Italian classics and seasonal ingredients. Prices in USD.</p></div>
       <div class="menu-layout">
         <img class="menu-photo" src="../assets/oliva-960.webp" alt="A plated dish served at a restaurant table" loading="lazy" decoding="async">
         <div>
-          <details open><summary>Antipasti</summary>
-            <dl><dt>Burrata</dt><dd>Heirloom tomatoes, basil and extra virgin olive oil.</dd><dt>Arancini ai funghi</dt><dd>Crisp mushroom risotto bites with Parmigiano.</dd></dl>
+          <details open>
+            <summary>Antipasti</summary>
+            <dl>
+              <dt><span>Burrata</span><span class="menu-price">$13</span></dt>
+              <dd>Heirloom tomatoes, basil and extra virgin olive oil.</dd>
+              <dt><span>Arancini ai funghi</span><span class="menu-price">$10</span></dt>
+              <dd>Crisp mushroom risotto bites with Parmigiano.</dd>
+              <dt><span>Focaccia al rosmarino</span><span class="menu-price">$8</span></dt>
+              <dd>Warm rosemary focaccia with whipped ricotta and olive oil.</dd>
+              <dt><span>Insalata di finocchio</span><span class="menu-price">$11</span></dt>
+              <dd>Shaved fennel, orange, olives and lemon dressing.</dd>
+            </dl>
           </details>
-          <details><summary>Pasta &amp; mains</summary>
-            <dl><dt>Tagliatelle al ragù</dt><dd>Hand-cut pasta with slow-cooked beef ragù.</dd><dt>Risotto ai funghi</dt><dd>Wild mushrooms, thyme and Parmigiano.</dd><dt>Branzino al limone</dt><dd>Sea bass with lemon and seasonal greens.</dd></dl>
+          <details>
+            <summary>Pasta &amp; risotto</summary>
+            <dl>
+              <dt><span>Tagliatelle al ragù</span><span class="menu-price">$19</span></dt>
+              <dd>Hand-cut pasta with slow-cooked beef ragù.</dd>
+              <dt><span>Risotto ai funghi</span><span class="menu-price">$18</span></dt>
+              <dd>Wild mushrooms, thyme and Parmigiano.</dd>
+              <dt><span>Ravioli ricotta e spinaci</span><span class="menu-price">$17</span></dt>
+              <dd>Ricotta and spinach ravioli with sage brown butter.</dd>
+              <dt><span>Spaghetti alle vongole</span><span class="menu-price">$22</span></dt>
+              <dd>Clams, garlic, parsley and a splash of white wine.</dd>
+            </dl>
           </details>
-          <details><summary>Dolci</summary>
-            <dl><dt>Tiramisù</dt><dd>Espresso, mascarpone and cocoa.</dd><dt>Panna cotta</dt><dd>Vanilla cream with seasonal fruit.</dd></dl>
+          <details>
+            <summary>Secondi</summary>
+            <dl>
+              <dt><span>Branzino al limone</span><span class="menu-price">$25</span></dt>
+              <dd>Sea bass with lemon and seasonal greens.</dd>
+              <dt><span>Pollo alla milanese</span><span class="menu-price">$20</span></dt>
+              <dd>Crisp chicken cutlet with arugula and lemon.</dd>
+              <dt><span>Melanzane alla parmigiana</span><span class="menu-price">$16</span></dt>
+              <dd>Baked eggplant layered with tomato, basil and mozzarella.</dd>
+              <dt><span>Tagliata di manzo</span><span class="menu-price">$27</span></dt>
+              <dd>Sliced steak with arugula, shaved Parmigiano and balsamic.</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>Dolci</summary>
+            <dl>
+              <dt><span>Tiramisù</span><span class="menu-price">$8</span></dt>
+              <dd>Espresso, mascarpone and cocoa.</dd>
+              <dt><span>Panna cotta</span><span class="menu-price">$7</span></dt>
+              <dd>Vanilla cream with seasonal fruit.</dd>
+              <dt><span>Affogato</span><span class="menu-price">$7</span></dt>
+              <dd>Vanilla gelato with a shot of hot espresso.</dd>
+            </dl>
+          </details>
+          <details>
+            <summary>Drinks</summary>
+            <dl>
+              <dt><span>Limonata al basilico</span><span class="menu-price">$5</span></dt>
+              <dd>Sparkling lemon and basil cooler.</dd>
+              <dt><span>Aranciata rossa</span><span class="menu-price">$5</span></dt>
+              <dd>Sparkling blood orange soda.</dd>
+              <dt><span>Espresso</span><span class="menu-price">$3</span></dt>
+              <dd>A single shot of Italian roast.</dd>
+              <dt><span>Cappuccino</span><span class="menu-price">$4</span></dt>
+              <dd>Espresso with steamed milk and a soft foam.</dd>
+              <dt><span>Aperol spritz</span><span class="menu-price">$10</span></dt>
+              <dd>Aperol, prosecco and soda over ice.</dd>
+              <dt><span>House wine by the glass</span><span class="menu-price">$8</span></dt>
+              <dd>Choose a crisp white or a dry red.</dd>
+            </dl>
           </details>
         </div>
       </div>
