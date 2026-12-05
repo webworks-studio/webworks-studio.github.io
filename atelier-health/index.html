@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#182b24">
+<meta name="description" content="Explore Atelier Health, an interactive dental practice website demo by Monark Enterprise. Browse services and try an appointment request.">
+<title>Atelier Health | Dental practice website demo by Monark Enterprise</title>
+<link rel="stylesheet" href="../assets/concept-demo.css">
+<script src="../assets/concept-request.js" defer></script>
+</head>
+<body class="clinic-demo">
+<div class="demo-bar"><div class="wrap"><span>Dental practice website demo</span><a href="../#work">Back to Monark Enterprise</a></div></div>
+<header class="site-nav"><nav class="wrap" aria-label="Atelier Health navigation">
+  <a class="wordmark" href="./">Atelier Health</a>
+  <div class="nav-links"><a href="#services">Services</a><a href="#first-visit">First visit</a><a href="#appointment">Appointments</a></div>
+</nav></header>
+<main>
+  <div class="hero wrap">
+    <div>
+      <p class="eyebrow">Dental care · Beirut</p>
+      <h1>Care with confidence.</h1>
+      <p class="lede">From routine check-ups to a plan for your smile, we make it easy to understand your options and take the next step.</p>
+      <div class="actions"><a class="button" href="#appointment">Try an appointment request</a><a href="#services">Explore services</a></div>
+    </div>
+    <img src="../assets/atelier-960.webp" width="960" height="960" alt="Bright dental treatment room with a blue dental chair" fetchpriority="high">
+  </div>
+  <section id="services" class="tinted" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">Care for every visit</h2>
+      <p class="section-copy">Browse the sample services to see how a practice can explain its care online.</p>
+      <div class="cards">
+        <article class="card"><div class="card-copy"><h3>Check-ups</h3><p>A review of your teeth and gums, with time for questions and a discussion of any next steps.</p></div></article>
+        <article class="card"><div class="card-copy"><h3>Cleaning</h3><p>Professional cleaning with practical advice for your daily care routine.</p></div></article>
+        <article class="card"><div class="card-copy"><h3>Fillings &amp; crowns</h3><p>Consultations for damaged or worn teeth, with an explanation of suitable materials and options.</p></div></article>
+        <article class="card"><div class="card-copy"><h3>Teeth whitening</h3><p>A review of your goals and whether professional whitening is suitable for you.</p></div></article>
+        <article class="card"><div class="card-copy"><h3>Clear aligners</h3><p>An initial consultation about alignment, including what assessment and follow-up can involve.</p></div></article>
+        <article class="card"><div class="card-copy"><h3>Children’s dental care</h3><p>Check-ups for younger patients, with simple explanations for children and their families.</p></div></article>
+      </div>
+    </div>
+  </section>
+  <section id="first-visit" aria-labelledby="visit-title">
+    <div class="wrap two-columns">
+      <div>
+        <h2 id="visit-title">Your first visit</h2>
+        <ol class="steps">
+          <li>Choose a service and a preferred day.</li>
+          <li>Discuss your goals and questions at the consultation.</li>
+          <li>Review your options, timing and estimated costs before deciding.</li>
+        </ol>
+      </div>
+      <div class="details">
+        <details><summary>What should I bring?</summary><p>For a real dental appointment, ask the practice whether to bring any relevant records or recent scans.</p></details>
+        <details><summary>Can I request a visit for a child?</summary><p>Choose Children’s dental care in the sample form to see how a parent can start an appointment request.</p></details>
+        <details><summary>What are the sample opening hours?</summary><p>Monday–Friday, 9 am–6 pm. Saturday, 9 am–4 pm.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="tinted" id="appointment" aria-labelledby="appointment-title">
+    <div class="wrap two-columns contact">
+      <div><h2 id="appointment-title">Request a visit</h2><p class="section-copy">Choose a service and a time of day to preview an appointment request.</p></div>
+      <form class="form-panel" aria-label="Sample appointment request" data-demo-request="Atelier Health demo appointment request" data-whatsapp="https://wa.me/9613409717">
+        <p>Atelier Health is a fictional practice. The WhatsApp test opens a draft addressed to Monark Enterprise.</p>
+        <noscript>Enable JavaScript to preview the sample request.</noscript>
+        <div data-request-fields hidden>
+          <label for="service">Service</label>
+          <select id="service" name="Service">
+            <option>Check-up</option><option>Cleaning</option><option>Fillings &amp; crowns</option><option>Teeth whitening</option><option>Clear aligners</option><option>Children’s dental care</option>
+          </select>
+          <label for="day">Preferred day</label>
+          <select id="day" name="Preferred day"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select>
+          <label for="time">Preferred time of day</label>
+          <select id="time" name="Preferred time"><option>Morning</option><option>Afternoon</option><option>Any available time</option></select>
+          <button type="submit" class="button">Preview appointment request</button>
+        </div>
+        <div class="form-result" data-request-result hidden>
+          <p role="status" data-request-preview></p>
+          <a class="button" data-whatsapp-draft target="_blank" rel="noopener noreferrer">Open WhatsApp test draft</a>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Atelier Health is a website concept by <a href="../#work">Monark Enterprise</a>.</div></footer>
+</body>
+</html>

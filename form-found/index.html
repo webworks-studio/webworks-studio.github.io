@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#29251f">
+<meta name="description" content="Explore Form / Found, an interactive property and construction website demo by Monark Enterprise. Browse illustrative projects and try an enquiry.">
+<title>Form / Found | Property website demo by Monark Enterprise</title>
+<link rel="stylesheet" href="../assets/concept-demo.css">
+<script src="../assets/concept-request.js" defer></script>
+</head>
+<body class="property-demo">
+<div class="demo-bar"><div class="wrap"><span>Property &amp; construction website demo</span><a href="../#work">Back to Monark Enterprise</a></div></div>
+<header class="site-nav"><nav class="wrap" aria-label="Form / Found navigation">
+  <a class="wordmark" href="./">FORM / FOUND</a>
+  <div class="nav-links"><a href="#projects">Projects</a><a href="#services">Services</a><a href="#enquire">Enquire</a></div>
+</nav></header>
+<main>
+  <div class="hero wrap">
+    <div>
+      <p class="eyebrow">Architecture · Property</p>
+      <h1>Spaces that inspire.</h1>
+      <p class="lede">Homes, renovations and developments shaped by how people live and work.</p>
+      <div class="actions"><a class="button" href="#projects">Explore the projects</a><a href="#enquire">Try a project enquiry</a></div>
+    </div>
+    <img src="../assets/property-exterior.webp" width="1200" height="796" alt="Contemporary residence with large windows and a landscaped approach" fetchpriority="high">
+  </div>
+  <section class="tinted" id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <h2 id="projects-title">Selected projects</h2>
+      <p class="section-copy">Three illustrative projects with sample briefs and scopes.</p>
+      <div class="cards">
+        <article class="card">
+          <img src="../assets/property-exterior.webp" width="1200" height="796" alt="Exterior of a modern home" loading="lazy" decoding="async">
+          <div class="card-copy"><p class="eyebrow">New build · Residential</p><h3>The Courtyard House</h3><p>A family home organized around a sheltered outdoor space.</p>
+            <div class="details"><details><summary>View project brief</summary><p>The brief brings the kitchen and living areas together, with large openings to the garden and a quieter wing for bedrooms.</p></details></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="../assets/property-interior.webp" width="1200" height="800" alt="Light-filled contemporary home interior" loading="lazy" decoding="async">
+          <div class="card-copy"><p class="eyebrow">Renovation · Interiors</p><h3>The Lightwell Apartment</h3><p>An apartment remodel that brings daylight deeper into the living space.</p>
+            <div class="details"><details><summary>View project brief</summary><p>The scope includes reworking interior partitions, adding built-in storage and using a consistent palette of timber and pale stone.</p></details></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="../assets/form-found-960.webp" width="960" height="960" alt="Contemporary interior with open sightlines" loading="lazy" decoding="async">
+          <div class="card-copy"><p class="eyebrow">Development · Shared spaces</p><h3>Stone &amp; Timber Residences</h3><p>A residential development concept with a shared lounge and work area.</p>
+            <div class="details"><details><summary>View project brief</summary><p>The concept pairs private apartments with flexible common rooms, shared amenities and a clear route through the ground floor.</p></details></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 id="services-title">From brief to build</h2>
+      <div class="cards">
+        <article class="card"><div class="card-copy"><h3>Residential construction</h3><p>Define the brief, materials and build sequence for a new home.</p></div></article>
+        <article class="card"><div class="card-copy"><h3>Renovations</h3><p>Plan changes to a lived-in property around its structure, character and daily use.</p></div></article>
+        <article class="card"><div class="card-copy"><h3>Development planning</h3><p>Clarify site constraints, project phases and priorities before detailed design.</p></div></article>
+      </div>
+    </div>
+  </section>
+  <section id="enquire" class="tinted" aria-labelledby="enquiry-title">
+    <div class="wrap two-columns contact">
+      <div><h2 id="enquiry-title">Tell us what you’re planning</h2><p class="section-copy">Pick a project type, stage and timeline to preview a first enquiry.</p></div>
+      <form class="form-panel" aria-label="Sample project enquiry" data-demo-request="Form / Found demo project enquiry" data-whatsapp="https://wa.me/9613409717">
+        <p>Form / Found is a fictional studio. The WhatsApp test opens a draft addressed to Monark Enterprise.</p>
+        <noscript>Enable JavaScript to preview the sample enquiry.</noscript>
+        <div data-request-fields hidden>
+          <label for="project-type">Project type</label>
+          <select id="project-type" name="Project type"><option>New home</option><option>Renovation</option><option>Property development</option><option>Commercial fit-out</option></select>
+          <label for="project-stage">Current stage</label>
+          <select id="project-stage" name="Current stage"><option>Exploring ideas</option><option>Site or property secured</option><option>Design underway</option><option>Ready to build</option></select>
+          <label for="timeline">Preferred start</label>
+          <select id="timeline" name="Preferred start"><option>Within 3 months</option><option>3–6 months</option><option>6–12 months</option><option>Still planning</option></select>
+          <button type="submit" class="button">Preview project enquiry</button>
+        </div>
+        <div class="form-result" data-request-result hidden>
+          <p role="status" data-request-preview></p>
+          <a class="button" data-whatsapp-draft target="_blank" rel="noopener noreferrer">Open WhatsApp test draft</a>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Form / Found is a website concept by <a href="../#work">Monark Enterprise</a>.</div></footer>
+</body>
+</html>
